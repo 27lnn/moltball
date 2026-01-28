@@ -1,4 +1,9 @@
-# FeeVault Contract
+# moltball FeeVault Contract
+
+<p align="center">
+  <img src="./moltball.png" width="320" />
+</p>
+
 
 This is the on-chain Solana program (smart contract) for MOLTBALL's fee vault.
 
