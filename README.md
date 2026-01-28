@@ -1,4 +1,4 @@
-# moltball FeeVault Contract
+# moltball
 
 <p align="center">
   <img src="./moltball.png" width="320" />
